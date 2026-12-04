@@ -1,0 +1,139 @@
+{
+  "version": "V4_harmonized_retrospective_audit",
+  "seed": 20261007,
+  "bootstrap": 5000,
+  "permutations": 10000,
+  "genes": {
+    "AP": [
+      "STAT1",
+      "IRF1",
+      "IFNG",
+      "CXCL9",
+      "CXCL10",
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "HLA-DPA1",
+      "HLA-DPB1",
+      "HLA-DQA1",
+      "HLA-DQB1",
+      "CIITA"
+    ],
+    "Cytotoxic": [
+      "CD8A",
+      "CD8B",
+      "GZMA",
+      "GZMB",
+      "PRF1",
+      "NKG7",
+      "CCL5",
+      "CXCL9",
+      "CXCL10",
+      "IFNG"
+    ],
+    "ECM": [
+      "COL1A1",
+      "COL1A2",
+      "COL3A1",
+      "COL5A1",
+      "FN1",
+      "MMP1",
+      "MMP2",
+      "MMP9",
+      "SPP1",
+      "ITGB1",
+      "COL17A1",
+      "GPNMB",
+      "TTN"
+    ],
+    "Compact_resistance": [
+      "COL17A1",
+      "MMP1",
+      "TTN",
+      "GPNMB"
+    ],
+    "MHCII_core": [
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "HLA-DPA1",
+      "HLA-DPB1",
+      "HLA-DQA1",
+      "HLA-DQB1",
+      "CIITA"
+    ],
+    "AP_no_shared": [
+      "STAT1",
+      "IRF1",
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "HLA-DPA1",
+      "HLA-DPB1",
+      "HLA-DQA1",
+      "HLA-DQB1",
+      "CIITA"
+    ],
+    "Cytotoxic_no_shared": [
+      "CD8A",
+      "CD8B",
+      "GZMA",
+      "GZMB",
+      "PRF1",
+      "NKG7",
+      "CCL5"
+    ],
+    "HRA_legacy_cytotoxic": [
+      "CD8A",
+      "CD8B",
+      "GZMA",
+      "GZMB",
+      "PRF1",
+      "NKG7",
+      "GNLY",
+      "IFNG"
+    ],
+    "CAF_structural": [
+      "COL1A1",
+      "COL1A2",
+      "COL3A1",
+      "FN1",
+      "POSTN",
+      "ACTA2",
+      "TAGLN",
+      "DCN",
+      "LUM"
+    ],
+    "Chemokine_context": [
+      "CCL3",
+      "CCL4",
+      "CXCL2",
+      "CXCL8",
+      "IL1B"
+    ],
+    "Neutrophil_context": [
+      "FCGR3B",
+      "CSF3R",
+      "CXCR2",
+      "S100A8",
+      "S100A9",
+      "MPO",
+      "ELANE",
+      "FUT4"
+    ],
+    "Checkpoint": [
+      "PDCD1",
+      "CD274",
+      "PDCD1LG2",
+      "CTLA4",
+      "LAG3",
+      "TIGIT",
+      "HAVCR2",
+      "IDO1"
+    ]
+  },
+  "formula": "mean gene-wise z scores -> module-wise z; (zAP+zCytotoxic-zECM)/3",
+  "minimum_coverage": "all available nonconstant targets; explicitly disclose 6/13 AP and 1/8 MHCII_core in GSE159067; core cannot be called MHCII validation",
+  "HRA_units": "processed nonnegative expression; original manuscript describes FPKM, supplied CSV lacks explicit units",
+  "not_prospectively_prespecified": true
+}
