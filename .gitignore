@@ -1,0 +1,15 @@
+# Keep local datasets, generated scores, environments and production assets out of Git.
+*
+!*/
+!*.py
+!*.R
+!*.mjs
+!*.md
+!requirements-check.txt
+!/.gitignore
+!/public_ici_feasibility/results/project_review_v4/bulk_score_definitions.json
+!/public_ici_feasibility/results/project_review_v4/bulk/cross_platform_shared_genes.csv
+**/__pycache__/
+**/.venv/
+**/node_modules/
+**/data/
